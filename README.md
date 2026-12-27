@@ -35,3 +35,7 @@ Standalone **Magisk / KernelSU / APatch / FolkPatch** module packaging the patch
 - If your ROM has a **PowerKeeper / per-app FPS cap**, disable it for `com.nothing.camera` if `1080p60` feels capped at 30 fps.
 - The app itself runs normally after install; root is only needed to mount it into `/system_ext` (and apply `sepolicy.rule` + `resetprop`).
 - **Disclaimer:** Won't work properly on non-CMF Phone 1 hardware or ROMs missing Nothing's `/vendor` camera blobs.
+
+## Contributors
+- **[@maximumchar](https://github.com/maximumchar)** — Project owner, device testing, and logs.
+- **Antigravity (Google DeepMind)** — Smali patches, native dependency & SELinux packaging, and documentation.
