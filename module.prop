@@ -1,0 +1,6 @@
+id=ntcamera_cmf_phone1
+name=Nothing Camera (CMF Phone 1 / Tetris)
+version=v1.0 (16.1.00.93.20-g720)
+versionCode=161009320
+author=maximumchar (HyperOS4_CMF)
+description=Standalone Nothing Camera (NTCamera 16.1.00.93.20) port for CMF Phone 1 (Tetris/A015) custom ROMs. Includes A17 viewfinder/gesture fixes, offlineproc JNI libs, aux camera whitelist, SELinux rules for priv_app, EXIF empty-ASCII save fix, SpecialTypeProvider self-trust, and Portrait bounds guard.

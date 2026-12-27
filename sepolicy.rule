@@ -1,0 +1,18 @@
+# Minimal SELinux allowances so NTCamera works in priv_app on non-Nothing/non-HyperOS ROMs
+# (On stock Nothing OS / HyperOS4_CMF, cmf_port cert maps to platform_app; on other ROMs it runs as priv_app.)
+allow priv_app vendor_hal_noth_camera_service service_manager find
+allow priv_app vendor_hal_camera_default binder { call transfer }
+allow vendor_hal_camera_default priv_app binder { call transfer }
+allow priv_app vendor_hal_camera_default fd use
+
+allow priv_app mtk_hal_isphal_service service_manager find
+allow priv_app mtk_hal_atms_service service_manager find
+allow priv_app mtk_hal_camera binder { call transfer }
+allow mtk_hal_camera priv_app binder { call transfer }
+allow priv_app mtk_hal_camera fd use
+
+allow priv_app hal_graphics_allocator_default binder call
+allow priv_app hal_graphics_allocator_default fd use
+allow priv_app hal_graphics_allocator_hwservice hwservice_manager find
+allow priv_app hal_graphics_mapper_hwservice hwservice_manager find
+allow priv_app dmabuf_system_heap_device chr_file { read open getattr ioctl }
